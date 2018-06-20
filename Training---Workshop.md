@@ -14,6 +14,10 @@ I think it would be good to integrate our own training material with the Birdhou
   - Notebooks with examples, tutorials and exercises
   - Test framework
 
+## Prep work
+
+Mourad has already installed a JupyterHub server on medus. Owslib is installed, we can test stuff. 
+
 
 ## Climate informatics landscape [1-2h]
 Provide an overview of what other institutions are doing to improve how climate datasets are accessed and processed. 
