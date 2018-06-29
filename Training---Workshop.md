@@ -20,7 +20,7 @@ Mourad has already installed a JupyterHub server on medus. Owslib is installed, 
 
 
 ## Climate informatics landscape [1-2h]
-Provide an overview of what other institutions are doing to improve how climate datasets are accessed and processed. 
+Provide an overview of what other institutions are doing to improve how climate datasets are accessed and processed. The [presentation by Nils](https://www.overleaf.com/16185956kbnbzftsqbqv#/62090487/) is a good starting point. 
 - Copernicus
 - NASA EDAS
 - Pangeo
