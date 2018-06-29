@@ -19,8 +19,11 @@ I think it would be good to integrate our own training material with the Birdhou
 Mourad has already installed a JupyterHub server on medus. Owslib is installed, we can test stuff. 
 
 
-## Climate informatics landscape [1-2h]
+## Day 1 AM: Climate informatics landscape [1-2h]
 Provide an overview of what other institutions are doing to improve how climate datasets are accessed and processed. The [presentation by Nils](https://www.overleaf.com/16185956kbnbzftsqbqv#/62090487/) is a good starting point. 
+See _Climate Informatics Landscape_ in google slides.
+
+Topics:
 - Copernicus
 - NASA EDAS
 - Pangeo
@@ -29,8 +32,11 @@ Provide an overview of what other institutions are doing to improve how climate 
 - Canadian Geospatial Data Infrastructure
 - GeoMet
 
-## Standards for interoperability - overview [1.5h]
+## Day 1 AM: Standards for interoperability - overview [1.5h]
 You've got all these different initiatives going, and one approach to make those different solutions accessible is to provide them through standards. 
+See _Standards for Interoperability_ in google slides.
+
+Topics: 
 - What's an API ?
 - The Open Geospatial Consortium: what is it, how does it work ?
 - WFS
@@ -40,15 +46,40 @@ You've got all these different initiatives going, and one approach to make those
 - SOS
 - GDDS
 
-## Hands-on exercices with clients [3h]
+## Day 1 PM: Hands-on exercices with clients [3h]
 Practice accessing open climate resources (eg GeoMET) using different clients
+Write as Jupyter notebooks in the birdhouse-workshop repo.
+
 - OWSlib (python)
 - Matlab
 - QGIS
 - ArcGIS
-- Requesting and displaying a polygon (JupyterLab?)
+- Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.)
 
-## PAVICS processes [3h]
+## Day 2 AM: Writing WPS processes with PyWPS [3h]
+
+Notebook ?
+
+Topics: 
+- PyCharm installation (or other ?)
+- Conda environments [10m]
+- Create a new bird using cookie-cutter [10m]
+- Study simple processes [15m]
+- Process definition [5m]
+- Inputs definition [10m]
+- Output definition [5m]
+- Writing a process + exercices [30m]
+- Testing processes + exercices [30m]
+- Development workflow [45m]
+  - Git intro
+  - Submitting issues
+  - Submitting a pull request to github
+  - Reviewing code
+  - Automated testing tools 
+ 
+## Day 2 PM: PAVICS processes [1h]
+
+Hands-on exercises
 - CDO processes 
 - ICCLIM processes
 - Subsetting and averaging processes
@@ -57,8 +88,19 @@ Practice accessing open climate resources (eg GeoMET) using different clients
 - Run processes on PCIC downscaled data
 - Run processes on EC station obs
 
+## Day 2 PM: PAVICS user interface
 
+Topics: 
+- UI tour
+- Search data
+- Visualize netCDF files
+- Launch processes
+- Workflows
+- Monitor execution
 
+## Day 2 PM: Feedback
+
+Collect feedback from participants
 
 
   
