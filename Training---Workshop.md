@@ -56,6 +56,10 @@ Write as Jupyter notebooks in the birdhouse-workshop repo.
 - ArcGIS
 - Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.)
 
+## Day 1 Evening
+ - Go out
+
+
 ## Day 2 AM: Writing WPS processes with PyWPS [3h]
 
 Notebook ?
