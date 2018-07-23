@@ -41,10 +41,10 @@ See _Standards for Interoperability_ in google slides.
 Topics: 
 - What's an API ?
 - The Open Geospatial Consortium: what is it, how does it work ?
-- WFS
-- WMS
-- WCS
-- WPS
+- WFS (TL)
+- WMS (TL)
+- WCS (TL)
+- WPS (TL)
 - SOS
 - GDDS
 
