@@ -49,6 +49,7 @@ Topics:
 ## Day 1 PM: Hands-on exercices with clients [3h]
 Practice accessing open climate resources (eg GeoMET) using different clients
 Write as Jupyter notebooks in the birdhouse-workshop repo.
+See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_owslib/owslib-wps.ipynb
 
 - OWSlib (python)
 - Matlab
