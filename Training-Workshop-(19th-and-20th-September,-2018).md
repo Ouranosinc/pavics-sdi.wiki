@@ -8,6 +8,7 @@ I think it would be good to integrate our own training material with the Birdhou
 
 - Trainees
   - Basic Python
+  - Miniconda3
   - Laptop
 - Ouranos
   - JupyterHub/JupyterLab instance with dependencies installed and account created for users
@@ -69,8 +70,9 @@ See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_ow
 Notebook ?
 
 Topics: 
-- PyCharm installation (or other ?)
-- Conda environments [10m]
+- PyCharm installation (or other ? Pycharm is great for development + testing, why not?)
+- PyCharm training (TJS)
+- Conda environments [10m] (TJS)
 - Create a new bird using cookie-cutter [10m]
 - Study simple processes [15m]
 - Process definition [5m]
@@ -78,7 +80,7 @@ Topics:
 - Output definition [5m]
 - Writing a process + exercices [30m]
 - Testing processes + exercices [30m]
-- Development workflow [45m]
+- Development workflow [45m] (TJS)
   - Git intro
   - Submitting issues
   - Submitting a pull request to github
