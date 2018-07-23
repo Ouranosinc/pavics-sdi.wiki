@@ -58,7 +58,7 @@ See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_ow
 - Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.)
 
 ## Day 1 Evening
- - Go out
+ - Organize social event (pick location, make reservations, etc). 
 
 
 ## Day 2 AM: Writing WPS processes with PyWPS [3h]
