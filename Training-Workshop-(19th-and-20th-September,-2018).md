@@ -25,14 +25,14 @@ See _Climate Informatics Landscape_ in google slides.
 
 Topics:
 - Copernicus
-- NASA EDAS
-- NCAR
+- NASA EDAS (TJS)
+- NCAR (TJS)
 - Pangeo
 - NCI
 - Research platforms
-- Canadian Geospatial Data Infrastructure
+- Canadian Geospatial Data Infrastructure (TJS)
 - GeoMet
-- Open Data/Government Movement
+- Open Data/Government Movement (TJS)
 
 ## Day 1 AM: Standards for interoperability - overview [1.5h]
 You've got all these different initiatives going, and one approach to make those different solutions accessible is to provide them through standards. 
@@ -40,7 +40,7 @@ See _Standards for Interoperability_ in google slides.
 
 Topics: 
 - What's an API ?
-- The Open Geospatial Consortium: what is it, how does it work ?
+- The Open Geospatial Consortium: what is it, how does it work ? (TJS)
 - WFS (TL)
 - WMS (TL)
 - WCS (TL)
@@ -53,11 +53,12 @@ Practice accessing open climate resources (eg GeoMET) using different clients
 Write as Jupyter notebooks in the birdhouse-workshop repo.
 See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_owslib/owslib-wps.ipynb
 
-- OWSlib (python) (TL)
+- OWSlib (Python) (TJS, TL)
+- Fiona / GeoPandas (Python) (TJS)
 - Matlab (TL - is there a client?)
-- QGIS (TL)
+- QGIS (TJS, TL)
 - ArcGIS (TL)
-- Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.) 
+- Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.) (TJS)
 
 ## Day 1 Evening
  - Organize social event (pick location, make reservations, etc). 
