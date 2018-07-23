@@ -19,18 +19,20 @@ I think it would be good to integrate our own training material with the Birdhou
 Mourad has already installed a JupyterHub server on medus. Owslib is installed, we can test stuff. 
 
 
-## Day 1 AM: Climate informatics landscape [1-2h] (DH)
+## Day 1 AM: Climate informatics landscape [1-2h] (DH, TJS)
 Provide an overview of what other institutions are doing to improve how climate datasets are accessed and processed. The [presentation by Nils](https://www.overleaf.com/16185956kbnbzftsqbqv#/62090487/) is a good starting point. 
 See _Climate Informatics Landscape_ in google slides.
 
 Topics:
 - Copernicus
 - NASA EDAS
+- NCAR
 - Pangeo
 - NCI
 - Research platforms
 - Canadian Geospatial Data Infrastructure
 - GeoMet
+- Open Data/Government Movement
 
 ## Day 1 AM: Standards for interoperability - overview [1.5h]
 You've got all these different initiatives going, and one approach to make those different solutions accessible is to provide them through standards. 
