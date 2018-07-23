@@ -53,11 +53,11 @@ Practice accessing open climate resources (eg GeoMET) using different clients
 Write as Jupyter notebooks in the birdhouse-workshop repo.
 See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_owslib/owslib-wps.ipynb
 
-- OWSlib (python)
-- Matlab
-- QGIS
-- ArcGIS
-- Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.)
+- OWSlib (python) (TL)
+- Matlab (TL - is there a client?)
+- QGIS (TL)
+- ArcGIS (TL)
+- Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.) 
 
 ## Day 1 Evening
  - Organize social event (pick location, make reservations, etc). 
@@ -87,13 +87,13 @@ Topics:
 ## Day 2 PM: PAVICS processes [1h]
 
 Hands-on exercises
-- CDO processes 
-- ICCLIM processes
-- Subsetting and averaging processes
-- Ensemble processing (if available)
-- Access to ESGF catalog
-- Run processes on PCIC downscaled data
-- Run processes on EC station obs
+- CDO processes (TL)
+- ICCLIM processes (TL)
+- Subsetting and averaging processes (TL)
+- Ensemble processing (if available) (TL?)
+- Access to ESGF catalog 
+- Run processes on PCIC downscaled data (TL)
+- Run processes on EC station obs (TL)
 
 ## Day 2 PM: PAVICS user interface
 
