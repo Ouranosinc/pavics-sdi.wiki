@@ -65,7 +65,7 @@ See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_ow
  - Organize social event (pick location, make reservations, etc). 
 
 
-## Day 2 AM: Writing WPS processes with PyWPS [3h]
+## Day 2 AM: Writing WPS processes with PyWPS [3h] (TJS)
 
 Notebook ?
 
@@ -73,7 +73,7 @@ Topics:
 - PyCharm installation (or other ? Pycharm is great for development + testing, why not?)
 - PyCharm training (TJS)
 - Conda environments [10m] (TJS)
-- Create a new bird using cookie-cutter [10m]
+- Create a new bird using cookie-cutter [10m] (TJS)
 - Study simple processes [15m]
 - Process definition [5m]
 - Inputs definition [10m]
@@ -98,7 +98,7 @@ Hands-on exercises
 - Run processes on PCIC downscaled data (TL)
 - Run processes on EC station obs (TL)
 
-## Day 2 PM: PAVICS user interface
+## Day 2 PM: PAVICS user interface (TJS)
 
 Topics: 
 - UI tour
