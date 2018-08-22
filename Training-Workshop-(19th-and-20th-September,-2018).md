@@ -70,14 +70,14 @@ See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_ow
 Notebook ?
 
 Topics: 
-- PyCharm installation (or other ? Pycharm is great for development + testing, why not?)
-- PyCharm training (TJS)
-- Conda environments [10m] (TJS)
-- Create a new bird using cookie-cutter [10m] (TJS)
 - Study simple processes [15m]
 - Process definition [5m]
 - Inputs definition [10m]
 - Output definition [5m]
+ 
+- PyCharm installation (or other ? Pycharm is great for development + testing, why not?)
+- PyCharm training (TJS)
+- Conda environments [10m] (TJS)
 - Writing a process + exercices [30m]
 - Testing processes + exercices [30m]
 - Development workflow [45m] (TJS)
@@ -89,14 +89,16 @@ Topics:
  
 ## Day 2 PM: PAVICS processes [1h]
 
+Present a few examples of programmatic workflows (access, subset, indices, download, mapping). 
+Create exercices based on that...
+
 Hands-on exercises
-- CDO processes (TL)
+- CDO processes (cat,...) (TL)
 - ICCLIM processes (TL)
 - Subsetting and averaging processes (TL)
-- Ensemble processing (if available) (TL?)
-- Access to ESGF catalog 
-- Run processes on PCIC downscaled data (TL)
-- Run processes on EC station obs (TL)
+- Access to ESGF catalog ??? 
+- Run processes on nrcan data (TL)
+- Run processes on EC station obs ???? (TL)
 
 ## Day 2 PM: PAVICS user interface (TJS)
 
