@@ -20,7 +20,7 @@ I think it would be good to integrate our own training material with the Birdhou
 Mourad has already installed a JupyterHub server on medus. Owslib is installed, we can test stuff. 
 
 
-## Day 1 AM: Climate informatics landscape [1-2h] (DH, TJS)
+## Day 1 AM: Climate informatics landscape [1h] (DH, TJS)
 Provide an overview of what other institutions are doing to improve how climate datasets are accessed and processed. The [presentation by Nils](https://www.overleaf.com/16185956kbnbzftsqbqv#/62090487/) is a good starting point. 
 See _Climate Informatics Landscape_ in google slides.
 
@@ -35,12 +35,12 @@ Topics:
 - GeoMet
 - Open Data/Government Movement (TJS)
 
-## Day 1 AM: Standards for interoperability - overview [1.5h]
+## Day 1 AM: Standards for interoperability - overview [1.5h] (TL, TJS)
 You've got all these different initiatives going, and one approach to make those different solutions accessible is to provide them through standards. 
 See _Standards for Interoperability_ in google slides.
 
 Topics: 
-- What's an API ?
+- What's an API ? (TJS)
 - The Open Geospatial Consortium: what is it, how does it work ? (TJS)
 - WFS (TL)
 - WMS (TL)
@@ -54,9 +54,9 @@ Practice accessing open climate resources (eg GeoMET) using different clients
 Write as Jupyter notebooks in the birdhouse-workshop repo.
 See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_owslib/owslib-wps.ipynb
 
-- OWSlib (Python) (TJS, TL)
+- OWSlib (Python) (DH)
 - Fiona / GeoPandas (Python) (TJS)
-- Matlab (TL - is there a client?)
+- Matlab (TL - is there a client? TODO : check if matlab client available for jupyter)
 - QGIS (TJS, TL)
 - ArcGIS (TL)
 - Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.) (TJS)
