@@ -7,8 +7,8 @@ I think it would be good to integrate our own training material with the Birdhou
 ## Pre-requisites
 
 - Trainees
-  - Basic Python
-  - Miniconda3
+  - Basic understanding of Python (2 or 3)
+  - ~Anaconda/Miniconda3~ (Easier to manage with PyCharm)
   - QGIS
   - PyCharm - Community Edition (see Training)
   - Laptop
@@ -27,6 +27,7 @@ Provide an overview of what other institutions are doing to improve how climate 
 See _Climate Informatics Landscape_ in google slides.
 
 Topics:
+- Open Source/Data Movement (TJS)
 - Copernicus
 - NASA EDAS (TJS)
 - NCAR (TJS)
@@ -35,7 +36,6 @@ Topics:
 - Research platforms
 - Canadian Geospatial Data Infrastructure (TJS)
 - GeoMet
-- Open Data/Government Movement (TJS)
 
 ## Day 1 AM: Standards for interoperability - overview [1.5h] (TL, TJS)
 You've got all these different initiatives going, and one approach to make those different solutions accessible is to provide them through standards. 
@@ -76,14 +76,12 @@ Topics:
 - Process definition [5m]
 - Inputs definition [10m]
 - Output definition [5m]
- 
-- PyCharm installation (or other ? Pycharm is great for development + testing, why not?)
-- PyCharm training (TJS)
-- Conda environments [10m] (TJS)
+- PyCharm installation (or other? Anaconda --> Spyder IDE?)
+- PyCharm and Conda training [40m] (TJS)
 - Writing a process + exercices [30m]
 - Testing processes + exercices [30m]
 - Development workflow [45m] (TJS)
-  - Git intro
+  - GitHub intro
   - Submitting issues
   - Submitting a pull request to github
   - Reviewing code
