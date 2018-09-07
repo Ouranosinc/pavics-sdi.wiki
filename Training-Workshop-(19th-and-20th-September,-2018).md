@@ -10,6 +10,7 @@ I think it would be good to integrate our own training material with the Birdhou
   - Basic Python
   - Miniconda3
   - QGIS
+  - PyCharm - Community Edition (see Training)
   - Laptop
 - Ouranos
   - JupyterHub/JupyterLab instance with dependencies installed and account created for users
