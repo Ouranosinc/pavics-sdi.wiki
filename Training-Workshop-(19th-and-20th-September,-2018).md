@@ -27,44 +27,44 @@ Provide an overview of what other institutions are doing to improve how climate 
 See _Climate Informatics Landscape_ in google slides.
 
 Topics:
-- Open Source/Data Movement (TJS)
-- Copernicus
-- NASA EDAS (TJS)
-- NCAR (TJS)
-- Pangeo
-- NCI
-- Research platforms
-- Canadian Geospatial Data Infrastructure (TJS)
-- GeoMet
+- [ ] Open Source/Data Movement (TJS)
+- [ ] Copernicus
+- [ ] NASA EDAS (TJS)
+- [ ] NCAR (TJS)
+- [ ] Pangeo
+- [ ] NCI
+- [ ] Research platforms
+- [ ] Canadian Geospatial Data Infrastructure (TJS)
+- [ ] GeoMet
 
 ## Day 1 AM: Standards for interoperability - overview [1.5h] (TL, TJS)
 You've got all these different initiatives going, and one approach to make those different solutions accessible is to provide them through standards. 
 See _Standards for Interoperability_ in google slides.
 
 Topics: 
-- What's an API ? (TJS)
-- The Open Geospatial Consortium: what is it, how does it work ? (TJS)
-- WFS (TL)
-- WMS (TL)
-- WCS (TL)
-- WPS (TL)
-- SOS
-- GDDS
+- [ ] What's an API ? (TJS)
+- [ ] The Open Geospatial Consortium: what is it, how does it work ? (TJS)
+- [ ] WFS (TL)
+- [ ] WMS (TL)
+- [ ] WCS (TL)
+- [ ] WPS (TL)
+- [ ] SOS
+- [ ] GDDS
 
 ## Day 1 PM: Hands-on exercices with clients [3h]
 Practice accessing open climate resources (eg GeoMET) using different clients
 Write as Jupyter notebooks in the birdhouse-workshop repo.
 See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_owslib/owslib-wps.ipynb
 
-- OWSlib (Python) (DH)
-- Fiona / GeoPandas (Python) (TJS)
-- Matlab (TL - is there a client? TODO : check if matlab client available for jupyter)
-- QGIS (TJS, TL)
-- ArcGIS (TL)
-- Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.) (TJS)
+- [ ] OWSlib (Python) (DH)
+- [ ] Fiona / GeoPandas (Python) (TJS)
+- [ ] Matlab (TL - is there a client? TODO : check if matlab client available for jupyter)
+- [ ] QGIS (TJS, TL)
+- [ ] ArcGIS (TL)
+- [ ] Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.) (TJS)
 
 ## Day 1 Evening
- - Organize social event (pick location, make reservations, etc). 
+- [ ] Organize social event (pick location, make reservations, etc). 
 
 
 ## Day 2 AM: Writing WPS processes with PyWPS [3h] (TJS)
@@ -72,20 +72,20 @@ See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_ow
 Notebook ?
 
 Topics: 
-- Study simple processes [15m]
-- Process definition [5m]
-- Inputs definition [10m]
-- Output definition [5m]
-- PyCharm installation (or other? Anaconda --> Spyder IDE?)
-- PyCharm and Conda training [40m] (TJS)
-- Writing a process + exercices [30m]
-- Testing processes + exercices [30m]
-- Development workflow [45m] (TJS)
-  - GitHub intro
-  - Submitting issues
-  - Submitting a pull request to github
-  - Reviewing code
-  - Automated testing tools 
+- [ ] Study simple processes [15m]
+- [ ] Process definition [5m]
+- [ ] Inputs definition [10m]
+- [ ] Output definition [5m]
+- [ ] PyCharm installation (or other? Anaconda --> Spyder IDE?)
+- [ ] PyCharm and Conda training [40m] (TJS)
+- [ ] Writing a process + exercices [30m]
+- [ ] Testing processes + exercices [30m]
+- [ ] Development workflow [45m] (TJS)
+  - [ ] GitHub intro
+  - [ ] Submitting issues
+  - [ ] Submitting a pull request to github
+  - [ ] Reviewing code
+  - [ ] Automated testing tools 
  
 ## Day 2 PM: PAVICS processes [1h]
 
@@ -93,26 +93,24 @@ Present a few examples of programmatic workflows (access, subset, indices, downl
 Create exercices based on that...
 
 Hands-on exercises
-- CDO processes (cat,...) (TL)
-- ICCLIM processes (TL)
-- Subsetting and averaging processes (TL)
-- Access to ESGF catalog ??? 
-- Run processes on nrcan data (TL)
-- Run processes on EC station obs ???? (TL)
+- [ ] CDO processes (cat,...) (TL)
+- [ ] ICCLIM processes (TL)
+- [ ] Subsetting and averaging processes (TL)
+- [ ] Access to ESGF catalog ??? 
+- [ ] Run processes on nrcan data (TL)
+- [ ] Run processes on EC station obs ???? (TL)
 
 ## Day 2 PM: PAVICS user interface (TJS)
 
 Topics: 
-- UI tour
-- Search data
-- Visualize netCDF files
-- Launch processes
-- Workflows
-- Monitor execution
+- [ ] UI tour
+- [ ] Search data
+- [ ] Visualize netCDF files
+- [ ] Launch processes
+- [ ] Workflows
+- [ ] Monitor execution
 
 ## Day 2 PM: Feedback
 
 Collect feedback from participants
-
-
-  
+- [ ] SurveyMonkey? Google Form?
