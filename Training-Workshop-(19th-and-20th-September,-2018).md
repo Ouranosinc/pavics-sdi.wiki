@@ -36,6 +36,7 @@ Topics:
 - [ ] Research platforms
 - [ ] Canadian Geospatial Data Infrastructure (TJS)
 - [ ] GeoMet
+- [ ] Intro to PAVICS: What do we gain from it?
 
 ## Day 1 AM: Standards for interoperability - overview [1.5h] (TL, TJS)
 You've got all these different initiatives going, and one approach to make those different solutions accessible is to provide them through standards. 
@@ -48,8 +49,8 @@ Topics:
 - [x] WMS (TL)
 - [x] WCS (TL)
 - [x] WPS (TL)
-- [ ] SOS --> Seems overkill
-- [ ] GDDS --> Seems overkill
+- [ ] ~SOS~ --> Seems overkill
+- [ ] ~GDDS~ --> Seems overkill
 
 ## Day 1 PM: Hands-on exercices with clients [3h]
 Practice accessing open climate resources (eg GeoMET) using different clients
