@@ -44,12 +44,12 @@ See _Standards for Interoperability_ in google slides.
 Topics: 
 - [x] What's an API ? (TJS)
 - [x] The Open Geospatial Consortium: what is it, how does it work ? (TJS)
-- [ ] WFS (TL)
-- [ ] WMS (TL)
-- [ ] WCS (TL)
-- [ ] WPS (TL)
-- [ ] SOS
-- [ ] GDDS
+- [x] WFS (TL)
+- [x] WMS (TL)
+- [x] WCS (TL)
+- [x] WPS (TL)
+- [ ] SOS --> Seems overkill
+- [ ] GDDS --> Seems overkill
 
 ## Day 1 PM: Hands-on exercices with clients [3h]
 Practice accessing open climate resources (eg GeoMET) using different clients
