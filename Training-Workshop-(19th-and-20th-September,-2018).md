@@ -27,7 +27,7 @@ Provide an overview of what other institutions are doing to improve how climate 
 See _Climate Informatics Landscape_ in google slides.
 
 Topics:
-- [ ] Open Source/Data Movement (TJS)
+- [x] Open Source/Data Movement (TJS)
 - [ ] Copernicus
 - [ ] NASA EDAS (TJS)
 - [ ] NCAR (TJS)
@@ -42,8 +42,8 @@ You've got all these different initiatives going, and one approach to make those
 See _Standards for Interoperability_ in google slides.
 
 Topics: 
-- [ ] What's an API ? (TJS)
-- [ ] The Open Geospatial Consortium: what is it, how does it work ? (TJS)
+- [x] What's an API ? (TJS)
+- [x] The Open Geospatial Consortium: what is it, how does it work ? (TJS)
 - [ ] WFS (TL)
 - [ ] WMS (TL)
 - [ ] WCS (TL)
@@ -76,7 +76,7 @@ Topics:
 - [ ] Process definition [5m]
 - [ ] Inputs definition [10m]
 - [ ] Output definition [5m]
-- [ ] PyCharm installation (or other? Anaconda --> Spyder IDE?)
+- [x] PyCharm installation (or other? Anaconda --> Spyder IDE?)
 - [ ] PyCharm and Conda training [40m] (TJS)
 - [ ] Writing a process + exercices [30m]
 - [ ] Testing processes + exercices [30m]
