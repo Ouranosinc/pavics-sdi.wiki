@@ -34,11 +34,11 @@ See _Climate Informatics Landscape_ in google slides.
 
 Topics:
 - [x] Open Source/Data Movement (TJS)
-- [ ] Copernicus
-- [ ] NASA EDAS (TJS)
+- [x] Copernicus
+- [x] NASA EDAS (TJS)
 - [ ] NCAR (TJS)
 - [ ] Pangeo
-- [ ] NCI
+- [x] NCI
 - [ ] Research platforms
 - [ ] Canadian Geospatial Data Infrastructure (TJS)
 - [ ] GeoMet
