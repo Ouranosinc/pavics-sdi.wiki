@@ -1,6 +1,10 @@
 # Content
 
-Note that there is material already developed by the Birdhouse team: http://birdhouse-workshop.readthedocs.io/en/latest/
+**A GitHub repository for source material relevant to the workshop can be found here:**
+
+**https://github.com/Ouranosinc/pavics-ogc-training**
+
+_Note that there is material already developed by the Birdhouse team: http://birdhouse-workshop.readthedocs.io/en/latest/_
 
 I think it would be good to integrate our own training material with the Birdhouse stuff. 
 
