@@ -37,9 +37,8 @@ Topics:
 - [x] Copernicus
 - [x] NASA EDAS (TJS)
 - [ ] NCAR (TJS)
-- [ ] Pangeo
+- [x] Pangeo
 - [x] NCI
-- [ ] Research platforms
 - [ ] Canadian Geospatial Data Infrastructure (TJS)
 - [ ] GeoMet
 - [ ] Intro to PAVICS: What do we gain from it?
