@@ -1,3 +1,5 @@
+
+
 # Content
 
 **A GitHub repository for source material relevant to the workshop can be found here:**
@@ -26,6 +28,8 @@ I think it would be good to integrate our own training material with the Birdhou
 Mourad has already installed a JupyterHub server on Medus. OWSlib is installed, we can test stuff. 
 
 **It would be good to send out a survey to get a sense of what participants are expecting. A link to one can be found here: https://docs.google.com/forms/d/1SYen8EZ_WQpaUB5xMYDGRifOsJKwr7gbV4w-DbcrcIU/edit**
+
+
 
 
 ## Day 1 AM: Climate informatics landscape [1h] (DH, TJS)
