@@ -67,7 +67,6 @@ See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_ow
 - [ ] OWSlib (Python) (DH)
 - [ ] Create nice graphics with Fiona / GeoPandas (Python) (TJS)
 - [ ] QGIS (TJS, TL)
-- [ ] Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.) (TJS)
 
 ## Day 1 Evening
 - [ ] Organize social event (pick location, make reservations, etc). 
