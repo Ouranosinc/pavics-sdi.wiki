@@ -65,10 +65,8 @@ Write as Jupyter notebooks in the birdhouse-workshop repo.
 See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_owslib/owslib-wps.ipynb
 
 - [ ] OWSlib (Python) (DH)
-- [ ] Fiona / GeoPandas (Python) (TJS)
-- [ ] Matlab (TL - is there a client? TODO : check if matlab client available for jupyter)
+- [ ] Create nice graphics with Fiona / GeoPandas (Python) (TJS)
 - [ ] QGIS (TJS, TL)
-- [ ] ArcGIS (TL)
 - [ ] Requesting and displaying a polygon (JupyterLab? Won't be installed. Only JupyterHub is currently installed.) (TJS)
 
 ## Day 1 Evening
