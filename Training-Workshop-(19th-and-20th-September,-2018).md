@@ -83,15 +83,15 @@ Topics:
 - [ ] Inputs definition [10m]
 - [ ] Output definition [5m]
 - [x] PyCharm installation (or other? Anaconda --> Spyder IDE?)
-- [ ] PyCharm and Conda training [40m] (TJS)
+- [x] PyCharm and Conda training [40m] (TJS)
 - [ ] Writing a process + exercices [30m]
 - [ ] Testing processes + exercices [30m]
-- [ ] Development workflow [45m] (TJS)
-  - [ ] GitHub intro
-  - [ ] Submitting issues
-  - [ ] Submitting a pull request to github
-  - [ ] Reviewing code
-  - [ ] Automated testing tools 
+- [x] Development workflow [45m] (TJS)
+  - [x] GitHub intro
+  - [x] Submitting issues
+  - [x] Submitting a pull request to github
+  - [x] Reviewing code
+  - [x] Automated testing tools 
  
 ## Day 2 PM: PAVICS processes [1h]
 
