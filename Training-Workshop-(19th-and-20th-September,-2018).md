@@ -64,9 +64,10 @@ Practice accessing open climate resources (eg GeoMET) using different clients
 Write as Jupyter notebooks in the birdhouse-workshop repo.
 See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_owslib/owslib-wps.ipynb
 
-- [ ] OWSlib (Python) (DH)
+- [ ] OWSlib and console access (Python) (TL)
 - [ ] Create nice graphics with Fiona / GeoPandas (Python) (TJS)
 - [ ] QGIS (TJS, TL)
+- [ ] List of exercices to complete in class
 
 ## Day 1 Evening
 - [ ] Organize social event (pick location, make reservations, etc). 
