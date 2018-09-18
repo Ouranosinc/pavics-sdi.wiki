@@ -78,14 +78,14 @@ See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_ow
 Notebook ?
 
 Topics: 
-- [ ] Study simple processes [15m]
-- [ ] Process definition [5m]
-- [ ] Inputs definition [10m]
-- [ ] Output definition [5m]
 - [x] PyCharm installation (or other? Anaconda --> Spyder IDE?)
 - [x] PyCharm and Conda training [40m] (TJS)
 - [ ] Writing a process + exercices [30m]
-- [ ] Testing processes + exercices [30m]
+  - [ ] Study simple processes [15m]
+  - [ ] Process definition [5m]
+  - [ ] Inputs definition [10m]
+  - [ ] Output definition [5m]
+  - [ ] Testing processes + exercices [30m]
 - [x] Development workflow [45m] (TJS)
   - [x] GitHub intro
   - [x] Submitting issues
@@ -102,7 +102,7 @@ Hands-on exercises
 - [ ] CDO processes (cat,...) (TL)
 - [ ] ICCLIM processes (TL)
 - [ ] Subsetting and averaging processes (TL)
-- [ ] Access to ESGF catalog ??? 
+- [ ] Access to ESGF catalog with pyesgf (DH)
 - [ ] Run processes on nrcan data (TL)
 - [ ] Run processes on EC station obs ???? (TL)
 
@@ -116,7 +116,7 @@ Topics:
 - [ ] Workflows
 - [ ] Monitor execution
 
-## Day 2 PM: Feedback
+## Day 2 PM: Feedback (DH)
 
 Collect feedback from participants
 - [ ] SurveyMonkey? Google Form?
