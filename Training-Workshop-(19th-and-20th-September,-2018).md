@@ -80,7 +80,7 @@ Notebook ?
 Topics: 
 - [x] PyCharm installation (or other? Anaconda --> Spyder IDE?)
 - [x] PyCharm and Conda training [40m] (TJS)
-- [ ] Writing a process + exercices [30m]
+- [x] Writing a process + exercices [30m]
   - [ ] Study simple processes [15m]
   - [ ] Process definition [5m]
   - [ ] Inputs definition [10m]
