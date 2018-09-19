@@ -30,20 +30,18 @@ Mourad has already installed a JupyterHub server on Medus. OWSlib is installed, 
 **It would be good to send out a survey to get a sense of what participants are expecting. A link to one can be found here: https://docs.google.com/forms/d/1SYen8EZ_WQpaUB5xMYDGRifOsJKwr7gbV4w-DbcrcIU/edit**
 
 
-
-
 ## Day 1 AM: Climate informatics landscape [1h] (DH, TJS)
-Provide an overview of what other institutions are doing to improve how climate datasets are accessed and processed. The [presentation by Nils](https://www.overleaf.com/16185956kbnbzftsqbqv#/62090487/) is a good starting point. 
+Provide an overview of what other institutions are doing to improve how climate data sets are accessed and processed. The [presentation by Nils](https://www.overleaf.com/16185956kbnbzftsqbqv#/62090487/) is a good starting point. 
 See _Climate Informatics Landscape_ in google slides.
 
 Topics:
 - [x] Open Source/Data Movement (TJS)
 - [x] Copernicus
 - [x] NASA EDAS (TJS)
-- [ ] NCAR (TJS)
+- [x] NCAR (TJS)
 - [x] Pangeo
 - [x] NCI
-- [ ] Canadian Geospatial Data Infrastructure (TJS)
+- [x] Canadian Geospatial Data Infrastructure (TJS)
 - [x] GeoMet
 - [x] Intro to PAVICS: What do we gain from it?
 
@@ -59,15 +57,14 @@ Topics:
 - [x] WCS (TL)
 - [x] WPS (TL)
 
-## Day 1 PM: Hands-on exercices with clients [3h]
-Practice accessing open climate resources (eg GeoMET) using different clients
+## Day 1 PM: Hands-on exersices with clients [3h]
+Practice accessing open climate resources (e.g. GeoMET) using different clients
 Write as Jupyter notebooks in the birdhouse-workshop repo.
 See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_owslib/owslib-wps.ipynb
 
 - [ ] OWSlib and console access (Python) (TL)
-- [ ] Create nice graphics with Fiona / GeoPandas (Python) (TJS)
-- [ ] QGIS (TJS, TL)
-- [ ] List of exercices to complete in class
+- [x] QGIS (TJS, TL)
+- [x] List of exercises to complete in class [TL, TJS]
 
 ## Day 1 Evening
 - [ ] Organize social event (pick location, make reservations, etc). 
@@ -78,25 +75,25 @@ See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_ow
 Notebook ?
 
 Topics: 
-- [x] PyCharm installation (or other? Anaconda --> Spyder IDE?)
+- [x] PyCharm installation (TJS)
 - [x] PyCharm and Conda training [40m] (TJS)
-- [x] Writing a process + exercices [30m]
+- [x] Writing a process + exercises [30m]
   - [ ] Study simple processes [15m]
   - [ ] Process definition [5m]
   - [ ] Inputs definition [10m]
   - [ ] Output definition [5m]
-  - [ ] Testing processes + exercices [30m]
-- [x] Development workflow [45m] (TJS)
+  - [ ] Testing processes + exercises [30m]
+- [x] Development workflow (Git Training) [45m] (TJS)
   - [x] GitHub intro
   - [x] Submitting issues
-  - [x] Submitting a pull request to github
+  - [x] Submitting a pull request to GitHub
   - [x] Reviewing code
-  - [x] Automated testing tools 
+  - [x] Automated testing tools (Continuous Integration)
  
 ## Day 2 PM: PAVICS processes [1h]
 
 Present a few examples of programmatic workflows (access, subset, indices, download, mapping). 
-Create exercices based on that...
+Create exercises based on that...
 
 Hands-on exercises
 - [ ] CDO processes (cat,...) (TL)
@@ -111,7 +108,7 @@ Hands-on exercises
 Topics: 
 - [ ] UI tour
 - [ ] Search data
-- [ ] Visualize netCDF files
+- [ ] Visualize NetCDF files
 - [ ] Launch processes
 - [ ] Workflows
 - [ ] Monitor execution
