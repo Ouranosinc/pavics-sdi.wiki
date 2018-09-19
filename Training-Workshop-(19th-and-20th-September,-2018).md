@@ -64,6 +64,7 @@ See https://github.com/bird-house/birdhouse-workshop/blob/master/tutorials/31_ow
 
 - [ ] OWSlib and console access (Python) (TL)
 - [x] QGIS (TJS, TL)
+- [ ] OWSlib and Folium (TJS) 
 - [x] List of exercises to complete in class [TL, TJS]
 
 ## Day 1 Evening
