@@ -30,6 +30,9 @@ Mourad has already installed a JupyterHub server on Medus. OWSlib is installed, 
 **It would be good to send out a survey to get a sense of what participants are expecting. A link to one can be found here: https://docs.google.com/forms/d/1SYen8EZ_WQpaUB5xMYDGRifOsJKwr7gbV4w-DbcrcIU/edit**
 
 
+https://docs.google.com/presentation/d/1ASsWtblcKljKl76WnFDVnRJw_xn5rUmpn50WXZUJEBI/edit?usp=sharing
+https://docs.google.com/presentation/d/1ZLY_xthawKyJPbD3HNpLw4kdXmca4BIRsBgFTtYxm1s/edit?usp=sharing
+
 ## Day 1 AM: Climate informatics landscape [1h] (DH, TJS)
 Provide an overview of what other institutions are doing to improve how climate data sets are accessed and processed. The [presentation by Nils](https://www.overleaf.com/16185956kbnbzftsqbqv#/62090487/) is a good starting point. 
 See _Climate Informatics Landscape_ in google slides.
